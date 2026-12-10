@@ -61,10 +61,9 @@
         <div class="enquiry">
           <p class="eyebrow">Envoyer une demande</p>
           <h2>Indiquez-nous par où commencer.</h2>
-          <form action="https://formsubmit.co/contact@coradigroup.com" method="post">
-            <input type="hidden" name="_subject" value="Website enquiry">
-            <input type="hidden" name="_template" value="table">
-            <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <form action="/api/contact" method="post">
+            <input type="hidden" name="locale" value="fr">
+            <input class="trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div class="field">
               <label for="name">Nom complet</label>
               <input type="text" id="name" name="name" autocomplete="name" required>
@@ -106,6 +105,7 @@
               <textarea id="message" name="message" rows="6" required></textarea>
             </div>
             <button class="btn" type="submit">Envoyer la demande</button>
+            <p class="form-status" role="status" aria-live="polite" hidden></p>
           </form>
         </div>
       </div>

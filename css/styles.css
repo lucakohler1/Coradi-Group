@@ -1172,6 +1172,30 @@ a {
   color: var(--accent);
 }
 
+.form-status {
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #d5e8e9;
+  font-size: 0.9375rem;
+}
+
+.is-sent .form-status {
+  background: #eaffe3;
+  color: #09292b;
+}
+
+.is-error .form-status {
+  background: #3a2422;
+  color: #ffd9d4;
+}
+
+.enquiry .btn:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
 .trap {
   position: absolute;
   left: -9999px;
