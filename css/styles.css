@@ -1172,39 +1172,6 @@ a {
   color: var(--accent);
 }
 
-.form-status {
-  margin-top: 20px;
-  padding: 14px 18px;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.06);
-  color: #d5e8e9;
-  font-size: 0.9375rem;
-}
-
-.is-sent .form-status {
-  background: #eaffe3;
-  color: #09292b;
-}
-
-.is-error .form-status {
-  background: #3a2422;
-  color: #ffd9d4;
-}
-
-.enquiry .btn:disabled {
-  opacity: 0.6;
-  cursor: progress;
-}
-
-.trap {
-  position: absolute;
-  left: -9999px;
-}
-
-.enquiry h2 {
-  margin-bottom: 32px;
-}
-
 .reach {
   margin: var(--gap) 0 0;
   padding: 72px 0 64px;
@@ -1233,49 +1200,6 @@ a {
   color: #9fb9b9;
 }
 
-.enquiry {
-  margin: 56px -8px 0;
-  padding: 32px 20px;
-  border: 1px solid #2c4b4a;
-  border-radius: 20px;
-  background: #0e3335;
-}
-
-.enquiry h2 {
-  margin-bottom: 32px;
-}
-
-.enquiry .field input:not([type="radio"]),
-.enquiry .field select,
-.enquiry .field textarea {
-  border-color: #36585a;
-  background-color: #082426;
-  color: #fff;
-}
-
-.enquiry .field select {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='1.5'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E");
-}
-
-.enquiry .field select option {
-  background: #082426;
-}
-
-.enquiry .radio input {
-  accent-color: #eaffe3;
-}
-
-.enquiry .btn {
-  width: 100%;
-  margin-top: 8px;
-  background: #fff;
-  color: #000;
-}
-
-.enquiry .btn:hover {
-  background-color: #eaffe3;
-}
-
 .after ul {
   margin-top: 32px;
 }
@@ -1290,76 +1214,6 @@ a {
 .after .photo {
   height: 260px;
   margin-top: 32px;
-}
-
-.field {
-  margin-bottom: 20px;
-}
-
-.field label,
-.field legend {
-  display: block;
-  margin-bottom: 8px;
-  padding: 0;
-  font-weight: 500;
-}
-
-.field input:not([type="radio"]),
-.field select,
-.field textarea {
-  display: block;
-  width: 100%;
-  min-height: 48px;
-  padding: 11px 16px;
-  border: 1px solid var(--border-strong);
-  border-radius: 12px;
-  background-color: #fff;
-  color: #000;
-  font: 400 1rem/1.5 var(--sans);
-}
-
-.field select {
-  padding-right: 40px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23333' stroke-width='1.5'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E");
-  background-position: right 14px center;
-  background-repeat: no-repeat;
-  background-size: 20px;
-  text-overflow: ellipsis;
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-.field textarea {
-  min-height: 150px;
-  resize: vertical;
-}
-
-.field input:not([type="radio"]):focus,
-.field select:focus,
-.field textarea:focus {
-  border-color: var(--focus);
-  outline: 2px solid var(--focus);
-  outline-offset: 2px;
-}
-
-fieldset.field {
-  min-width: 0;
-  border: 0;
-}
-
-.field .radio {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  margin: 0 28px 0 0;
-  font-weight: 400;
-}
-
-.radio input {
-  width: 20px;
-  height: 20px;
-  margin: 0 10px 0 0;
-  accent-color: #155e63;
 }
 
 .photo {
@@ -1451,12 +1305,6 @@ fieldset.field {
     margin: 0 0 0 12px;
   }
 
-  .field-pair {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-gap: 0 20px;
-  }
-
   .footer-end {
     display: flex;
     align-items: center;
@@ -1474,15 +1322,6 @@ fieldset.field {
 }
 
 @media (min-width: 768px) {
-  .enquiry {
-    margin: 64px 0 0;
-    padding: 40px;
-  }
-
-  .enquiry .btn {
-    width: auto;
-  }
-
   .after ul {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -2180,27 +2019,28 @@ fieldset.field {
     padding: 120px 0 128px;
   }
 
-  .contact-grid {
+  .office {
     display: grid;
     grid-template-columns: 5fr 7fr;
-    grid-gap: 24px;
+    grid-gap: 0 24px;
     align-items: start;
   }
 
-  .office {
-    position: -webkit-sticky;
-    position: sticky;
-    top: 120px;
-    max-width: 420px;
+  .office h2 {
+    grid-row: span 2;
+  }
+
+  .office dl {
+    margin-top: 0;
+  }
+
+  .office dl,
+  .office .aside {
+    grid-column: 2;
   }
 
   .office dd {
     font-size: 1.75rem;
-  }
-
-  .enquiry {
-    margin: 0;
-    padding: 56px;
   }
 
   .after li {
@@ -2510,16 +2350,6 @@ main {
 
   .dark .btn-outline {
     --sweep: rgba(174, 231, 156, 0.28);
-  }
-
-  .field label,
-  .field legend {
-    transition: color 0.2s;
-  }
-
-  .field:focus-within > label,
-  .field:focus-within > legend {
-    color: var(--accent);
   }
 
   @media (hover: hover) {

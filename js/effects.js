@@ -15,7 +15,6 @@ let TEXT = [
   '.logos li',
   '.after li',
   '.office dt',
-  '.enquiry',
   '.closing .btn',
 ].join(', ');
 
